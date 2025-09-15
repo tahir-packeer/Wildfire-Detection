@@ -1,1 +1,6 @@
 image_dataset/
+
+__pycache__/
+*.pyc
+*.pyo
+*.log
