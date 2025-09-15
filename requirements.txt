@@ -1,0 +1,13 @@
+# Core DL
+torch==2.8.0
+torchvision==0.23.0
+
+# Tabular + analysis
+pandas==2.3.2
+scikit-learn==1.7.1
+numpy==2.3.2
+
+# Plots & images
+matplotlib==3.10.6
+seaborn==0.13.2
+pillow==11.3.0

@@ -1,0 +1,30 @@
+first make the python virtual envoirament.
+
+
+python3 -m venv .venv
+source .venv\Scripts\activate
+python -m pip install --upgrade pip
+
+and then you have to install all the needed dependancies 
+
+run the command 
+
+pip install -r requirements.txt
+
+normally you would need to run the preprocess_dataset.py of yours to generate the preprocessed csv
+but i am zipping mine with it so no need.
+
+now you can run satellitev1.py by running the command below
+
+python satellitev1.py
+
+now you can run sensorv1.py by running the command below
+
+python sensorv1.py
+
+thats it i have added comments in both the new python files for better understanding 
+
+you can have a look at what the expected outcome is in expectedOutcome.png
+
+the accuracy values may differ as the model is yet to be trained
+
