@@ -50,6 +50,8 @@ from sklearn.metrics import (
     roc_curve,
 )
 
+from PIL import ImageFile
+ImageFile.LOAD_TRUNCATED_IMAGES = True
 
 # -------------------------------
 # Model: MobileNetV2 classifier

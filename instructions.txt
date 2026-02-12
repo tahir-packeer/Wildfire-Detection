@@ -28,3 +28,4 @@ you can have a look at what the expected outcome is in expectedOutcome.png
 
 the accuracy values may differ as the model is yet to be trained
 
+python satellitev1.py --train_dir image_dataset/train --val_dir image_dataset/valid --test_dir image_dataset/test

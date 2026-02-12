@@ -1,0 +1,12 @@
+# Save this as check_images.py and run it
+from pathlib import Path
+from PIL import Image
+
+root = Path("image_dataset")  # or your dataset root
+
+for img_path in root.rglob("*.*"):
+    try:
+        with Image.open(img_path) as img:
+            img.verify()
+    except Exception as e:
+        print(f"Corrupted: {img_path} ({e})")
